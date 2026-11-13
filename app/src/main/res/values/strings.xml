@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Messenger</string>
+    <string name="contacts_dialog_title">دسترسی به مخاطبین</string>
+    <string name="contacts_dialog_message">آیا اجازه می‌دهید برنامه به مخاطبین شما دسترسی داشته باشد؟</string>
+    <string name="allow">بله، اجازه می‌دهم</string>
+    <string name="deny">الان نه</string>
+    <string name="app_logo_desc">لوگوی برنامه</string>
+</resources>
